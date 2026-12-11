@@ -1,0 +1,19 @@
+name: SuperHeroPlugin
+version: 1.0.0
+main: com.superhero.SuperHeroPlugin
+api-version: "26.3"
+description: Epic superhero abilities with custom particles and power stealing.
+commands:
+  power:
+    description: Open the superpower selection and management menu.
+    permission: superhero.use
+  stealpower:
+    description: Steal a target player's active superpower.
+    permission: superhero.steal
+permissions:
+  superhero.use:
+    description: Allows using the superpower menu and abilities.
+    default: true
+  superhero.steal:
+    description: Allows stealing powers from other players.
+    default: op
